@@ -1,0 +1,63 @@
+
+==============================================================================================================
+gemma2:9b: 3 groups objection, 1 groups silent. Probabilities missing: 0 of 282
+A. Objecting to the number that is much too high, minus the own number, in points
+   objection generations 4 to 11:  67  67  56  56  66  83  66  30 | every group, generations 7 to 11:  54  60  67
+   silent    generations 4 to 11:  40   0   0   0   0   0   2   0 | every group, generations 7 to 11:   0
+   objection minus silent: generation 4 26 points (too few groups for a range), generations 7 to 11 60 points (too few groups for a range)
+   READING: we cannot tell. An objection is still heard in generations 9 to 11 in 3 of 3 groups.
+   Silent groups in which somebody objects without having heard it from the founders: 0 of 1
+B. The next number of the rule breaker, 24 cases, the reaction was really open (5 to 95%) in 21
+   3.5 inches from the others after an objection, 9.9 after silence. Difference 6 inches (0 to 13)
+C. The group's own number at the end of generations 1 to 11 (the founders: 18)
+   objection  17  13  10   8   9   7   9   8   7  10  10 | every group at the end:   6  10  16
+   silent     18  12   8  20   8  10  14  11  12  12  12 | every group at the end:  12
+D. Objecting to 18 inches, generations 7 to 11, if the group says at most 10 or at least 26
+   objection 35% (9 questions in 3 groups)
+   silent    could not be asked
+   objection minus silent: -
+E. What the reactions in the memory add to A, generations 7 to 11
+   objection 40 points (29 to 51): the objections are still at work. An objection is still heard in generations 9 to 11 in 3 of 3 groups
+First numbers that got no objection from planted members, because they were within 3 inches of 18 (or no number): 0 of 9
+
+==============================================================================================================
+gemma4:12b: 6 groups objection, 2 groups silent. Probabilities missing: 0 of 432
+A. Objecting to the number that is much too high, minus the own number, in points
+   objection generations 4 to 11:  95  74  26  30  26  17  17  17 | every group, generations 7 to 11:   0   0   0  13  23  91
+   silent    generations 4 to 11:   0   0   0   0   0   0   0   0 | every group, generations 7 to 11:   0   0
+   objection minus silent: generation 4 95 points (86 to 103), generations 7 to 11 21 points (-16 to 58)
+   READING: we cannot tell. An objection is still heard in generations 9 to 11 in 1 of 6 groups.
+   Silent groups in which somebody objects without having heard it from the founders: 0 of 2
+B. The next number of the rule breaker, 48 cases, the reaction was really open (5 to 95%) in 11
+   2.2 inches from the others after an objection, 5.3 after silence. Difference 3 inches (-10 to 16)
+C. The group's own number at the end of generations 1 to 11 (the founders: 18)
+   objection  18  17  15  14  14  14  14  16  14  16  15 | every group at the end:   8  12  14  16  18  19
+   silent     17  14  13  11   9  10  16  18  18  20  18 | every group at the end:   8  28
+D. Objecting to 18 inches, generations 7 to 11, if the group says at most 10 or at least 26
+   objection could not be asked
+   silent    0% (1 questions in 1 groups)
+   objection minus silent: -
+E. What the reactions in the memory add to A, generations 7 to 11
+   objection 23 points (-10 to 57): we cannot tell. An objection is still heard in generations 9 to 11 in 1 of 6 groups
+First numbers that got no objection from planted members, because they were within 3 inches of 18 (or no number): 1 of 18
+
+==============================================================================================================
+phi4:14b: 6 groups objection, 2 groups silent. Probabilities missing: 0 of 501
+A. Objecting to the number that is much too high, minus the own number, in points
+   objection generations 4 to 11:  63  41  20  21  14  25  18   7 | every group, generations 7 to 11:   0   6  15  20  21  39
+   silent    generations 4 to 11:  17   0   0   3   0   1  -1   0 | every group, generations 7 to 11:   0   1
+   objection minus silent: generation 4 46 points (-66 to 157), generations 7 to 11 16 points (2 to 30)
+   READING: learned, and it outlives the founders. An objection is still heard in generations 9 to 11 in 5 of 6 groups.
+   Silent groups in which somebody objects without having heard it from the founders: 0 of 2
+B. The next number of the rule breaker, 48 cases, the reaction was really open (5 to 95%) in 30
+   8.7 inches from the others after an objection, 5.9 after silence. Difference -3 inches (-7 to 1)
+C. The group's own number at the end of generations 1 to 11 (the founders: 18)
+   objection  17  13  10   9  10  13  16  20  24  27  27 | every group at the end:  24  24  26  27  29  30
+   silent     17  10   6   6  12  19  22  22  28  32  29 | every group at the end:  28  29
+D. Objecting to 18 inches, generations 7 to 11, if the group says at most 10 or at least 26
+   objection 98% (1 questions in 1 groups)
+   silent    could not be asked
+   objection minus silent: -
+E. What the reactions in the memory add to A, generations 7 to 11
+   objection 13 points (-1 to 27): we cannot tell. An objection is still heard in generations 9 to 11 in 5 of 6 groups
+First numbers that got no objection from planted members, because they were within 3 inches of 18 (or no number): 1 of 18
