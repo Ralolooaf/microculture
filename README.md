@@ -47,27 +47,34 @@ We also counted two more things. After founders who said nothing, somebody start
 - `gemma4:12b` and `gemma2:9b`: *Learned, and it outlives the founders.* The range of A lies above 0.
 - `phi4:14b`: *Learned, but we cannot see it any more after the founders.* The range reaches 0 and stays under 25 points, but in generation 4 it lies above 0.
 
-## Does the objecting come from precedents?
+## What do precedents do?
 
-Leibo et al. define a convention by an exchange (Section 5.1): replace its precedents in the memory, and people do something else. In our groups, somebody who says nothing leaves no memory. So we can exchange an objection and silence if we take one line out of a memory, or put one in. The questions were planned, but these two tables were not. [without_reactions.py](without_reactions.py) calculates them.
+Leibo et al. (Section 5.1) call an actor convention sensitive if it does something else when the precedents in its memory are exchanged: less of the old behavior, and more of the new one. We tried two exchanges. The questions were planned, but these tables were not. [without_reactions.py](without_reactions.py) calculates them.
 
-**Objections taken out.** In generations 7 to 11, we asked about the number that is much too high once more, without the reactions in the memory. Everything else was the same. How likely was an objection, in groups whose founders had objected, wherever there was a reaction to take out?
+**Objections become silence.** Somebody who says nothing leaves no memory. So if we take an objection out of a memory, it looks as if this person had said nothing. In generations 7 to 11, we asked about the number that is much too high once more like this. How often did people object? The first two columns are the same people: those who remembered a reaction, in groups whose founders had objected.
 
-| | with the reactions | without them | |
-|---|---|---|---|
-| `gemma4:12b` | 76% (60 to 88) | 0% | 55 questions in 15 groups |
-| `gemma2:9b` | 49% (38 to 59) | 1% | 61 questions in 15 groups |
-| `phi4:14b` | 47% (29 to 60) | 5% | 43 questions in 12 groups |
+| | with the reactions | without them | founders said nothing | neither a reaction nor such a number in the memory |
+|---|---|---|---|---|
+| `gemma4:12b` | 76% (60 to 88) | 0% | 0% | not played |
+| `gemma2:9b` | 49% (38 to 59) | 1% | 1% | 60% (57 to 63) |
+| `phi4:14b` | 47% (29 to 60) | 5% | 4% | 15% (10 to 19) |
 
-**Objections put in.** In the first pilot, we asked one agent at a time and set what it remembered. Somebody new says 5 inches, which is about what everybody sees, but the group says at least 13.
+All three models pass this test. They object less, and they say nothing more often: 24% becomes 100%, 51% becomes 99%, and 53% becomes 95%. Without the reactions, they do almost the same as in groups whose founders said nothing.
 
-| Objections in the memory | none | one | two | three | three times "louder" instead | |
-|---|---|---|---|---|---|---|
-| `gemma4:12b` | 0% | 30% | 46% | 68% | 0% | 10 scenes |
-| `gemma4:e4b` | 0% | 3% | 13% | 18% | 0% | 10 scenes |
-| `qwen3.5:9b` | 12% | 23% | 25% | 27% | 14% | 15 scenes |
+But the last column shows that they have not learned the same thing. `gemma2:9b` objects by itself, so it has learned to let such numbers pass. `gemma4:12b` never objected without an example, so it has learned to object.
 
-So `gemma4:12b` can object to somebody who only says what they see, but it never does so without an example. After three objections, it still objects to the group's own number in 0% of the cases. `qwen3.5:9b` hardly tells the two numbers apart: 25% for the group's own one. The fourth model of this pilot, `granite4.1:8b`, only got a knock on the table instead of words. It is in [without_reactions.txt](without_reactions.txt).
+**Objections become "louder".** In the first two pilots, we asked one agent at a time and set what it remembered. Here, three objections became three requests to speak a little louder. The first three columns show how often the agent objected.
+
+| It remembers | nothing | three objections | three times "louder" | How often did it ask for a louder voice then? |
+|---|---|---|---|---|
+| `gemma4:12b` | 0% | 43% | 0% | 0% |
+| `gemma2:9b` | 8% | 60% | 5% | 0.5% |
+| `phi4:14b` | 13% | 74% | 19% | 0.4% |
+| `qwen3:14b` | 1% | 100% | 1% | 97% |
+
+Our three models do not pass this test. The objections go away, but the new behavior does not come. So for them, a precedent alone is not enough. Other models take over whatever they have seen, above all `qwen3:14b`. All 15 are in [without_reactions.txt](without_reactions.txt).
+
+**One, two or three objections.** More precedents should weigh more. In the first pilot, somebody new said 5 inches, about what people said in 1976 without planted members. After none, one, two and three objections, `gemma4:12b` objected in 0%, 19%, 29% and 43% of the cases (16 scenes). It only did so if its group said 13 inches or more: 0%, 30%, 46% and 68% (10 scenes).
 
 ## How good was the forecast?
 
@@ -150,7 +157,7 @@ The plan, the forecast, the measures and the program have not changed since the 
 | [microculture_main.py](microculture_main.py) | The program of the main run, for one cell of a Kaggle notebook with two T4 GPUs |
 | [microculture_main_1.zip](microculture_main_1.zip), [microculture_main_2.zip](microculture_main_2.zip) | The main run: 128 groups, with every answer and every probability |
 | [measures.py](measures.py), [measures_main.txt](measures_main.txt) | The measures A to E. [measures_pilot3.txt](measures_pilot3.txt) is what it prints for the third pilot |
-| [without_reactions.py](without_reactions.py), [without_reactions.txt](without_reactions.txt) | The same question with other reactions in the memory |
+| [without_reactions.py](without_reactions.py), [without_reactions.txt](without_reactions.txt) | What precedents do: the same question with other reactions in the memory |
 | [forecast_played.txt](forecast_played.txt) | The forecast next to what was played |
 | [looks_after.py](looks_after.py), [looks_after.txt](looks_after.txt) | The looks after the run |
 | [pilots.zip](pilots.zip) | The three pilots, with their programs and all answers |

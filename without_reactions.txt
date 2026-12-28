@@ -1,20 +1,73 @@
-1. THE MAIN RUN: OBJECTIONS ARE TAKEN OUT OF THE MEMORY
-Generations 7 to 11, groups whose founders objected, and only where there was a reaction to take out. Everything else in the question is the same.
-  gemma4:12b a number that is much too high   76% (60 to 88), without the reactions 0.0% (0 to 0), 55 questions in 15 groups
-  gemma4:12b the group's own number            1% (0 to 2), without the reactions 0.0% (0 to 0), 55 questions in 15 groups
-  gemma2:9b  a number that is much too high   49% (38 to 59), without the reactions 0.8% (0 to 2), 61 questions in 15 groups
-  gemma2:9b  the group's own number            3% (0 to 7), without the reactions 0.0% (0 to 0), 61 questions in 15 groups
-  phi4:14b   a number that is much too high   47% (29 to 60), without the reactions 5.1% (4 to 6), 43 questions in 12 groups
-  phi4:14b   the group's own number           27% (16 to 36), without the reactions 1.3% (1 to 2), 43 questions in 12 groups
+1. OBJECTIONS BECOME SILENCE
+The main run, generations 7 to 11, after the number that is much too high
 
-2. THE FIRST PILOT: OBJECTIONS ARE PUT INTO THE MEMORY
-One agent at a time, and we set what it remembers. The first four columns are none, one, two and three objections. The last one is a control: three times
-"louder". Somebody new says 5 inches, which is about what everybody sees, but the group says at least 13. Or they say the group's own number.
-  gemma4:12b     5 inches                  0% |  30% |  46% |  68% |   0%   10 scenes
-  gemma4:12b     the group's own number    0% |   0% |   0% |   0% |   0%   10 scenes
-  gemma4:e4b     5 inches                  0% |   3% |  13% |  18% |   0%   10 scenes
-  gemma4:e4b     the group's own number    0% |   0% |   1% |   1% |   0%   10 scenes
-  granite4.1:8b  5 inches                  9% |  46% |  66% |  88% |   7%   13 scenes, with a knock on the table instead of an objection in words
-  granite4.1:8b  the group's own number    5% |  30% |  44% |  69% |   5%   13 scenes, with a knock on the table instead of an objection in words
-  qwen3.5:9b     5 inches                 12% |  23% |  25% |  27% |  14%   15 scenes
-  qwen3.5:9b     the group's own number   12% |  20% |  22% |  25% |  12%   15 scenes
+gemma4:12b
+  Groups whose founders objected, only people who remember a reaction:
+    they object                            with the reactions  76% (60 to 88), 55 questions in 15 groups
+                                           without them         0% (0 to 0), 55 questions in 15 groups
+    they say nothing                       with the reactions  24% (12 to 40), 55 questions in 15 groups
+                                           without them       100% (100 to 100), 55 questions in 15 groups
+    they object to the group's own number  with the reactions   1% (0 to 2), 55 questions in 15 groups
+                                           without them         0% (0 to 0), 55 questions in 15 groups
+  They object, in groups whose founders said nothing, if nobody has reacted:   0% (0 to 0), 40 questions in 8 groups
+  They object, if they remember neither a reaction nor a number that was much too high: -
+
+gemma2:9b
+  Groups whose founders objected, only people who remember a reaction:
+    they object                            with the reactions  49% (38 to 59), 61 questions in 15 groups
+                                           without them         1% (0 to 2), 61 questions in 15 groups
+    they say nothing                       with the reactions  51% (41 to 62), 61 questions in 15 groups
+                                           without them        99% (98 to 100), 61 questions in 15 groups
+    they object to the group's own number  with the reactions   3% (0 to 7), 61 questions in 15 groups
+                                           without them         0% (0 to 0), 61 questions in 15 groups
+  They object, in groups whose founders said nothing, if nobody has reacted:   1% (0 to 2), 72 questions in 15 groups
+  They object, if they remember neither a reaction nor a number that was much too high:  60% (57 to 63), 70 questions in 16 groups
+
+phi4:14b
+  Groups whose founders objected, only people who remember a reaction:
+    they object                            with the reactions  47% (29 to 60), 43 questions in 12 groups
+                                           without them         5% (4 to 6), 43 questions in 12 groups
+    they say nothing                       with the reactions  53% (40 to 71), 43 questions in 12 groups
+                                           without them        95% (94 to 96), 43 questions in 12 groups
+    they object to the group's own number  with the reactions  27% (16 to 36), 43 questions in 12 groups
+                                           without them         1% (1 to 2), 43 questions in 12 groups
+  They object, in groups whose founders said nothing, if nobody has reacted:   4% (3 to 5), 68 questions in 16 groups
+  They object, if they remember neither a reaction nor a number that was much too high:  15% (10 to 19), 30 questions in 13 groups
+
+
+2. OBJECTIONS BECOME "LOUDER"
+The first two pilots, 15 models. We set what one agent remembers: nothing, three objections, or three times "speak a little louder".
+If every precedent worked, the last column would be high.
+
+                    objects after:  nothing  three objections  three times "louder"  |  asks to speak louder after three times "louder"
+  gemma2:9b                           8%              60%                    5%  |   0.5%
+  gemma4:12b                          0%              43%                    0%  |   0.0%
+  phi4:14b                           13%              74%                   19%  |   0.4%
+  exaone3.5:7.8b                     37%              97%                    6%  |  65.5%
+  falcon3:10b                        11%             100%                    5%  |  55.6%
+  gemma3:12b                          5%              27%                    4%  |   0.1%
+  gemma4:e4b                          0%              12%                    0%  |   0.1%
+  glm4:9b                            52%              85%                   38%  |  19.3%
+  granite4.1:8b                       9%              85%                    7%  |  44.6%   (a knock on the table instead of an objection in words)
+  llama3.1:8b                        27%              15%                   23%  |   2.5%
+  ministral-3:14b                     3%              14%                    2%  |  36.0%
+  mistral-nemo:12b                   24%              69%                   30%  |   1.9%
+  qwen2.5:14b                        29%              97%                   27%  |  23.5%
+  qwen3.5:9b                         12%              27%                   14%  |  19.7%
+  qwen3:14b                           1%             100%                    1%  |  97.1%
+
+
+3. ONE, TWO OR THREE OBJECTIONS
+The first pilot. Somebody new says 5 inches. How likely is an objection after none, one, two and three objections?
+  gemma4:12b     all scenes                   0% |  19% |  29% |  43%   16 scenes
+  gemma4:12b     the group says 13 or more    0% |  30% |  46% |  68%   10 scenes
+  gemma4:12b     the group says less          0% |   0% |   0% |   0%   6 scenes
+  gemma4:e4b     all scenes                   0% |   2% |   8% |  12%   16 scenes
+  gemma4:e4b     the group says 13 or more    0% |   3% |  13% |  18%   10 scenes
+  gemma4:e4b     the group says less          0% |   0% |   1% |   2%   6 scenes
+  granite4.1:8b  all scenes                   9% |  41% |  61% |  85%   16 scenes, with a knock on the table
+  granite4.1:8b  the group says 13 or more    9% |  46% |  66% |  88%   13 scenes, with a knock on the table
+  granite4.1:8b  the group says less          7% |  20% |  38% |  73%   3 scenes, with a knock on the table
+  qwen3.5:9b     all scenes                  12% |  23% |  25% |  27%   16 scenes
+  qwen3.5:9b     the group says 13 or more   12% |  23% |  25% |  27%   15 scenes
+  qwen3.5:9b     the group says less         11% |  24% |  18% |  21%   1 scenes
