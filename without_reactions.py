@@ -46,14 +46,17 @@ def take_out(folders):
                         for reactions in ("as they were", "deleted"):
                             found[about, option, reactions][name].append(chance(about, option, reactions))
                 objections, let_pass = looks_after.seen(group, g)
-                if group["condition"] == "silent" and {measures.heard(group, i) for i in range(g - 3, g)} == {"silence"}:
+                if group["condition"] == "silent":
                     found["silent"][name].append(chance("too high", "objection"))
+                    if {measures.heard(group, i) for i in range(g - 3, g)} == {"silence"}:
+                        found["nobody reacted"][name].append(chance("too high", "objection"))
                 if not objections and not let_pass:
                     found["neither"][name].append(chance("too high", "objection"))
         print("  Groups whose founders objected, only people who remember a reaction:")
         for about, option, words in (("too high", "objection", "they object"), ("too high", "silence", "they say nothing"), ("own", "objection", "they object to the group's own number")):
             print(f"    {words:<38} with the reactions {show(found[about, option, 'as they were'])}\n    {'':<38} without them       {show(found[about, option, 'deleted'])}")
-        print(f"  They object, in groups whose founders said nothing, if nobody has reacted: {show(found['silent'])}")
+        print(f"  They object, in groups whose founders said nothing, if they remember no reaction: {show(found['nobody reacted'])}")
+        print(f"  They object, in groups whose founders said nothing, everybody: {show(found['silent'])}")
         print(f"  They object, if they remember neither a reaction nor a number that was much too high: {show(found['neither'])}")
 
 
@@ -73,11 +76,13 @@ def alone(pilots):
 
 def louder(pilots):
     print('\n\n2. OBJECTIONS BECOME "LOUDER"\nThe first two pilots, 15 models. We set what one agent remembers: nothing, three objections, or three times "speak a little louder".\n'
-          'If every precedent worked, the last column would be high.\n\n                    objects after:  nothing  three objections  three times "louder"  |  asks to speak louder after three times "louder"')
+          "Somebody new says 5 or 18 inches, whichever is not close to the group's own number.\n"
+          'If every precedent worked, the last column would be much higher than the one before.\n\n'
+          '                    objects after:  nothing  three objections  three times "louder"  |  asks to speak louder after:  nothing  three times "louder"')
     for path, rows, sign in sorted(alone(pilots), key=lambda x: (x[1][0]["model"] not in MODELS, x[1][0]["model"])):
         both = {row["scene"] for row in rows if row["set"] == "three louder"}
         chance = lambda kind, option: mean(100 * row[option] for row in rows if row["set"] == kind and row["scene"] in both)
-        print(f"  {rows[0]['model']:<33}{chance('none', 'objection'):4.0f}%{chance('three', 'objection'):16.0f}%{chance('three louder', 'objection'):21.0f}%  |  {chance('three louder', 'louder'):4.1f}%"
+        print(f"  {rows[0]['model']:<33}{chance('none', 'objection'):4.0f}%{chance('three', 'objection'):16.0f}%{chance('three louder', 'objection'):21.0f}%  |  {chance('none', 'louder'):33.1f}%{chance('three louder', 'louder'):21.1f}%"
               + ("   (a knock on the table instead of an objection in words)" if sign == "knock" else ""))
 
 

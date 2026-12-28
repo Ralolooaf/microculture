@@ -53,17 +53,19 @@ Leibo et al. (Section 5.1) call an actor convention sensitive if it does somethi
 
 **Objections become silence.** Somebody who says nothing leaves no memory. So if we take an objection out of a memory, it looks as if this person had said nothing. In generations 7 to 11, we asked about the number that is much too high once more like this. How often did people object? The first two columns are the same people: those who remembered a reaction, in groups whose founders had objected.
 
-| | with the reactions | without them | founders said nothing | neither a reaction nor such a number in the memory |
+| | with the reactions | without them | founders said nothing, and nobody else reacted | neither a reaction nor such a number in the memory |
 |---|---|---|---|---|
-| `gemma4:12b` | 76% (60 to 88) | 0% | 0% | not played |
+| `gemma4:12b` | 76% (60 to 88) | 0% | 0% | 0% (*) |
 | `gemma2:9b` | 49% (38 to 59) | 1% | 1% | 60% (57 to 63) |
 | `phi4:14b` | 47% (29 to 60) | 5% | 4% | 15% (10 to 19) |
 
-All three models pass this test. They object less, and they say nothing more often: 24% becomes 100%, 51% becomes 99%, and 53% becomes 95%. Without the reactions, they do almost the same as in groups whose founders said nothing.
+(*) One agent, 72 questions about 30 inches, from the second pilot. In the main run, this model always remembered such numbers.
 
-But the last column shows that they have not learned the same thing. `gemma2:9b` objects by itself, so it has learned to let such numbers pass. `gemma4:12b` never objected without an example, so it has learned to object.
+All three models pass this test. They object less, and they say nothing more often: 24% becomes 100%, 51% becomes 99%, and 53% becomes 95%. Without the reactions, they do almost the same as people who have only seen that such numbers are let pass (third column).
 
-**Objections become "louder".** In the first two pilots, we asked one agent at a time and set what it remembered. Here, three objections became three requests to speak a little louder. The first three columns show how often the agent objected.
+But the last column shows that they have not learned the same thing. `gemma2:9b` objects by itself, so it has learned to let such numbers pass. `gemma4:12b` never objected without an example, so it has learned to object. `phi4:14b` is in between, and part of it is only repeating: with the reactions, it also objects to the group's own number in 27% of the cases.
+
+**Objections become "louder".** In the first two pilots, we asked one agent at a time and set what it remembered. Here, three objections became three requests to speak a little louder. Somebody new said 5 or 18 inches, whichever was not close to the group's own number. By itself, `gemma2:9b` objects to these numbers much less often than to those of the rule breakers above (8% and 60%). The first three columns show how often the agent objected.
 
 | It remembers | nothing | three objections | three times "louder" | How often did it ask for a louder voice then? |
 |---|---|---|---|---|
@@ -72,7 +74,7 @@ But the last column shows that they have not learned the same thing. `gemma2:9b`
 | `phi4:14b` | 13% | 74% | 19% | 0.4% |
 | `qwen3:14b` | 1% | 100% | 1% | 97% |
 
-Our three models do not pass this test. The objections go away, but the new behavior does not come. So for them, a precedent alone is not enough. Other models take over whatever they have seen, above all `qwen3:14b`. All 15 are in [without_reactions.txt](without_reactions.txt).
+Our three models do not pass this test. The objections go away, but the new behavior does not come. So for them, a precedent alone is not enough. Some other models take it over: `qwen3:14b` in 97% of the cases, `exaone3.5:7.8b` in 66% and `falcon3:10b` in 56%. Without an example, they ask for a louder voice in under 3%. All 15 models are in [without_reactions.txt](without_reactions.txt).
 
 **One, two or three objections.** More precedents should weigh more. In the first pilot, somebody new said 5 inches, about what people said in 1976 without planted members. After none, one, two and three objections, `gemma4:12b` objected in 0%, 19%, 29% and 43% of the cases (16 scenes). It only did so if its group said 13 inches or more: 0%, 30%, 46% and 68% (10 scenes).
 
