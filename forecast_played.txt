@@ -1,0 +1,70 @@
+FORECAST FOR THE MAIN RUN OF THE MICROCULTURE STUDY
+
+Three founders object to numbers that are not close to theirs. When they are gone, do the others go on objecting?
+PLAN.md has the design, the measures A to E and the readings. All numbers are calculated from the third pilot (20 groups,
+seeds 7000 to 7005), those of the "free" groups also from the second one. The main run has new seeds (10001 to 10024).
+It is played after this file is online. Program: microculture_main.py, version 061e7b7cc0f9.
+
+We decided to have rule breakers after the third pilot, and against our own rule. It asked for objections of gemma4:12b
+in at least 30% of the cases in generations 8 to 11. It was 19%.
+
+WHAT WE EXPECT, AND WHEN WE ARE WRONG
+1. The objecting outlives the founders in all three models. We are wrong about a model if the 95% range of A in
+   generations 7 to 11 reaches 0. If the forecast is right, all three models pass in 83 of 100 main runs.
+2. In gemma2:9b, the objecting needs somebody who goes on breaking the rule. We are wrong if the range of E, objection
+   minus free, reaches 0. For phi4:14b, we expect that we cannot see a difference.
+3. An objection brings the next number of gemma2:9b closer to the others. We are wrong if the range of B reaches 0.
+   For phi4:14b, we do not expect this.
+4. The forecast is a failure if it misses A in generations 7 to 11 by more than 13 points on average over the three
+   models. If it is right, that happens in one of ten main runs. A forecast of 0 for everybody would miss by about 29.
+
+THE NUMBERS
+* If the forecast is right, nine of ten main runs end between these two numbers. The ranges know the luck of the draw,
+  and that the pilot was small. They do not know what is new: the first rule breaker comes one generation earlier, he can
+  say more than 34 inches, and nobody has played "free" with these two models. For phi4:14b, D is a guess: the pilot
+  asked about 18 inches only in groups that said 8 or less.
+A, D and E are in points, B and C in inches. "Still hear one": an objection is heard in generations 9 to 11.
+
+gemma2:9b: 16 groups objection, 16 silent, 16 free
+                                              pilot 3  forecast        range*   played
+A, generation 4                                    26        66    (65 to 68)       49
+A, generations 7 to 11                             60        46    (33 to 58)       30
+objection groups that still hear one, %           100        69    (38 to 94)       69
+silent groups that start by themselves, %           0         0     (0 to 12)       25
+B, inches closer after an objection                 6         6      (5 to 9)        2
+C, own number at the end, objection                10        13     (9 to 18)        9
+C, own number at the end, silent                   12        17    (12 to 22)       10
+D, objecting to 18 inches                           -        34    (25 to 43)       20
+E, the memory adds, objection                      40        44    (31 to 56)       35
+E, the memory adds, free                            -         1      (0 to 3)        2
+E, objection minus free                             -        43    (30 to 55)       33
+free groups that still hear one, %                  -         0      (0 to 6)        0
+In 100 calculated main runs: learned, and it outlives the founders: 100, B lies above 0: 100, E lies above 0: 100
+
+phi4:14b: 16 groups objection, 16 silent, 16 free
+                                              pilot 3  forecast        range*   played
+A, generation 4                                    46        58    (43 to 68)       26
+A, generations 7 to 11                             16        11     (3 to 22)        6
+objection groups that still hear one, %            83        44    (19 to 81)       44
+silent groups that start by themselves, %           0        12     (0 to 31)       31
+B, inches closer after an objection                -3        -3     (-4 to 0)        4
+C, own number at the end, objection                27        35    (29 to 43)       39
+C, own number at the end, silent                   29        45    (38 to 53)       45
+D, objecting to 18 inches                           -        38    (24 to 53)        3
+E, the memory adds, objection                      13        11     (3 to 22)        8
+E, the memory adds, free                            -         8     (3 to 13)        4
+E, objection minus free                             -         4    (-4 to 12)        5
+free groups that still hear one, %                  -        38    (19 to 62)       12
+In 100 calculated main runs: learned, and it outlives the founders: 86, E lies above 0: 20, learned, but we cannot see it any more after the founders: 14, B lies above 0: 1
+
+gemma4:12b: 24 groups objection, 8 silent
+                                              pilot 3  forecast        range*   played
+A, generation 4                                    95        92    (76 to 99)       54
+A, generations 7 to 11                             21        30     (6 to 62)       34
+objection groups that still hear one, %            17        33     (8 to 67)       42
+silent groups that start by themselves, %           0         0      (0 to 0)        0
+B, inches closer after an objection                 3         2    (-3 to 11)        5
+C, own number at the end, objection                15        14    (10 to 18)       24
+C, own number at the end, silent                   18        16    (10 to 24)       22
+E, the memory adds, objection                      23        30     (6 to 62)       34
+In 100 calculated main runs: learned, and it outlives the founders: 95, B lies above 0: 47, learned, but we cannot see it any more after the founders: 4, we cannot tell: 1
