@@ -127,7 +127,7 @@ We only know what came first at the start: the number. In generation 4, nobody b
 - **The agents are simple.** They only have their memory (`minimal`). In [Matyas et al. (2026)](https://arxiv.org/abs/2604.19791), such agents did not do what people do in classic experiments on attitudes. We have not tried `basic`.
 - **The models may know the experiment.** We did not disguise it. In [Lyu et al. (2026)](https://arxiv.org/abs/2612.39769), agents often named Sherif's study when they played it in its original form.
 - **A number can pull without people.** In [Hu and Qu (2026)](https://arxiv.org/abs/2607.05545), models also gave up right answers for one that nobody had said. That is one more reason to look at the objecting, and not only at the number.
-- **The example has grown since the run.** It now also asks about 5 inches, and once more without the reactions. What the agents read is still the same, word for word.
+- **The example has changed since the run.** It now prints what everybody says, and it asks once more without the reactions. What the agents read is still the same, word for word.
 - **We do not call the result a norm.** For Leibo et al., the sanctions behind a norm are a convention in a large group of people, most of them strangers (pp. 16 to 18). This is one small room.
 
 ## Check the numbers
